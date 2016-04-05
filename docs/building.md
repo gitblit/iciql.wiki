@@ -8,15 +8,9 @@ You may use Maven to run the test suite on the default database:
 
     mvn clean test
 
-### Ant
+You may use Maven to run the test suite on all tested databases:
 
-You may use Ant to build this project:
-
-    ant clean build
-
-You may execute the full test suite against all tested databases:
-
-     ant testsuite
+    mvn clean compile exec:exec
 
 ## Contributing
 Patches welcome in any form.
