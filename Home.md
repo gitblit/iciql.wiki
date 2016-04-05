@@ -1,1 +1,1 @@
-Welcome to the iciql wiki!
+docs/index.md

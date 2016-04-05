@@ -1,0 +1,38 @@
+site_name: Iciql
+site_url: http://iciql.com
+repo_url: https://github.com/gitblit/iciql
+repo_name: 'GitHub'
+site_description: A model-based database access wrapper for JDBC
+site_author: James Moger
+copyright: (c) 2011-2016 James Moger
+theme: 'material'
+extra:
+  logo: 'images/logo.png'
+  palette:
+    primary: 'grey'
+    accent: 'light blue'
+  author:
+    github: 'gitblit'
+    twitter: 'jamesmoger'
+
+markdown_extensions:
+    - smarty
+    - toc:
+        permalink: '#'
+    - sane_lists
+    - admonition
+    - nl2br
+    - def_list
+    - codehilite(css_class=code)
+pages:
+  - Home: 'index.md'
+  - Performance: 'performance.md'
+  - JaQu Comparison: 'jaqu_comparison.md'
+  - Table Models: 'model_classes.md'
+  - Data Type Adapters (DTAs): 'dta.md'
+  - Data Access Object (DAOs): 'dao.md'
+  - Versioning: 'table_versioning.md'
+  - SQL DSL Usage: 'usage.md'
+  - SQL DSL Examples: 'examples.md'
+  - Tools: 'tools.md'
+  - Building: 'building.md'
