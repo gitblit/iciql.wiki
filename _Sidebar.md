@@ -1,5 +1,5 @@
 - **About**
-    - [[Home|index]]
+    - [[Home|Home]]
     - [[Performance|performance]]
     - [[JaQu Comparison|jaqu_comparison]]
 - **Getting Started**
