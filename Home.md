@@ -1,5 +1,3 @@
-## Overview
-
 iciql **is**...
 
 - a model-based, database access wrapper for JDBC
