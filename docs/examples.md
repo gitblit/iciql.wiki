@@ -22,14 +22,20 @@ public static class ProductPrice {
 
 // select with generation of new anonymous inner class
 List<ProductPrice> productPrices =
-    db.from(p).
-    orderBy(p.productId).
-    select(new ProductPrice() {{
+    db.from(p)
+    .orderBy(p.productId)
+    .select(new ProductPrice() {{
         productName = p.productName;
         category = p.category;
         price = p.unitPrice;
     }});
-```java
+
+// select category, COUNT(*) from products where category != 'Seafood' group by category
+List<ValueCount<String>> categoryCounts =
+    db.from(p)
+    .where(p.category).isNot('Seafood')
+    .selectCount(p.category);
+```
 
 ### Insert Statements
 
