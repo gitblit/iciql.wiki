@@ -1,4 +1,4 @@
-Aside from this brief usage guide, please consult the [DSL examples](DSL_Examples) and the [unit tests](https://github.com/gitblit/iciql/tree/master/src/test/java/com/iciql/test).
+Aside from this brief usage guide, please consult the [DSL examples](DSL-Examples) and the [unit tests](https://github.com/gitblit/iciql/tree/master/src/test/java/com/iciql/test).
 
 ### Instantiating a Db
 
