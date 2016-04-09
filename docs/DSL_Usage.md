@@ -1,4 +1,4 @@
-Aside from this brief usage guide, please consult the [DSL examples](examples), the [javadoc](javadoc) and the [source code](https://github.com/gitblit/iciql).
+Aside from this brief usage guide, please consult the [DSL examples](DSL_Examples) and the [unit tests](https://github.com/gitblit/iciql/tree/master/src/test/java/com/iciql/test).
 
 ### Instantiating a Db
 
@@ -33,7 +33,7 @@ for (Product product : restock) {
 db.close();
 ```
 
-Please see the [examples](examples) page for more code samples.
+Please see the [examples](DSL_Examples) page for more code samples.
 
 ### Dynamic Runtime Queries
 

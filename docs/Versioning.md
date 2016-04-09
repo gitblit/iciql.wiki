@@ -30,7 +30,7 @@ The actual upgrade procedure is beyond the scope of iciql and is your responsibi
 
 ### Effective use of Versioning with a DAO
 
-When Iciql identifies that a version upgrade is necessary it will call the appropriate method and give you a `Db` instance.  With the `Db` instance you may open a version-specific [DAO](dao.html) instance that could give you a clean way to define all your upgrade commands.
+When Iciql identifies that a version upgrade is necessary it will call the appropriate method and give you a `Db` instance.  With the `Db` instance you may open a version-specific [DAO](Data_Access_Objects) instance that could give you a clean way to define all your upgrade commands.
 
 ```java
 public interface V2Upgrade extends Dao {

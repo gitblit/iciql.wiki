@@ -15,7 +15,7 @@ iciql **is not**...
 
 ## Fluent, type-safe SQL DSL with rich object mapping
 
-Born from the unfinished [JaQu][jaqu] subproject of H2 in August 2011, Iciql has [advanced the codebase](jaqu_comparison) & DSL greatly.  It supports more SQL syntax, more SQL data types, and all standard JDBC object types.
+Born from the unfinished [JaQu][jaqu] subproject of H2 in August 2011, Iciql has [advanced the codebase](JaQu_Comparison) & DSL greatly.  It supports more SQL syntax, more SQL data types, and all standard JDBC object types.
 
 ```java
 try (Db db = Db.open("jdbc:h2:mem:iciql")) {
@@ -31,7 +31,7 @@ try (Db db = Db.open("jdbc:h2:mem:iciql")) {
 
 ## Dynamic, annotated DAO with standard crud operations
 
-Inspired by JDBI, Iciql offers a similar [DAO feature](dao).  There are some clear benefits to using SQL directly rather than SQL-through-a-DSL so use each one where it makes the mose sense.
+Inspired by JDBI, Iciql offers a similar [DAO feature](Data_Access_Objects).  There are some clear benefits to using SQL directly rather than SQL-through-a-DSL so use each one where it makes the mose sense.
 
 ```java
 // Define your DAO with SQL annotations and optional type adapters
@@ -84,7 +84,7 @@ try (Db db = Db.open("jdbc:h2:mem:iciql")) {
 
 ## Flexible field data types
 
-The [Data Type Adapter feature](dta) allows you to customize how your SQL column data types map to/from Java objects.
+The [Data Type Adapter feature](Data_Type_Adapters) allows you to customize how your SQL column data types map to/from Java objects.
 
 This is very useful for mapping your field domain models to SQL without having to flatten them out to additional columns within your table.  In other words, you can use your database as an object store at the column level by implementing a `@TypeAdapter` (de)serialization step.
 
