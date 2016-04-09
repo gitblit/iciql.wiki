@@ -1,15 +1,15 @@
 - **About**
     - [[Home|Home]]
     - [[Performance|Performance]]
-    - [[JaQu Comparison|JaQu_Comparison]]
+    - [[JaQu Comparison|JaQu-Comparison]]
 - **Getting Started**
-    - [[Table Models|Table_Models]]
-    - [[Data Type Adapters (DTAs)|Data_Type_Adapters]]
-    - [[Data Access Object (DAOs)|Data_Access_Objects]]
+    - [[Table Models|Table-Models]]
+    - [[Data Type Adapters (DTAs)|Data-Type-Adapters]]
+    - [[Data Access Object (DAOs)|Data-Access-Objects]]
     - [[Versioning|Versioning]]
 - **DSL**
-    - [[DSL Usage|DSL_Usage]]
-    - [[ DSL Examples|DSL_Examples]]
+    - [[DSL Usage|DSL-Usage]]
+    - [[ DSL Examples|DSL-Examples]]
 - **Project**
     - [[Tools|Tools]]
     - [[Building|Building]]
