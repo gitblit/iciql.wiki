@@ -117,6 +117,39 @@ As of 2.0.0 iciql is now distributed through Maven Central and it's coordinates 
     </dependency>
 </dependencies>
 ```
+## Model Code Generation
+
+You can use exec-maven-plugin to create the model classes.
+
+```xml
+<plugin>
+	<groupId>org.codehaus.mojo</groupId>
+	<artifactId>exec-maven-plugin</artifactId>
+	<executions>
+		<execution>
+			<phase>generate-sources</phase>
+			<goals>
+				<goal>java</goal>
+			</goals>
+		</execution>
+	</executions>
+	<configuration>
+		<mainClass>com.iciql.util.GenerateModels</mainClass>
+		<arguments>
+			<argument>-url</argument>
+			<argument>jdbc:mysql://localhost:3306/sakila</argument>
+			<argument>-user</argument>
+			<argument>root</argument>
+			<argument>-password</argument>
+			<argument>*********</argument>
+			<argument>-folder</argument>
+			<argument>src/main/java/yourproject/model/iciql</argument>
+			<argument>-package</argument>
+			<argument>yourproject.model.iciql</argument>
+		</arguments>
+	</configuration>
+</plugin>
+```
 
 ## Java Runtime Requirement
 
